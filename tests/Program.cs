@@ -43,4 +43,12 @@ var shortCopy=CalculatorMeasurement.Read(shortCalc.Json());Assert(shortCopy.Shor
 Assert(shortCalc.Report().Contains("A–Z × 5"),"Short formula in report");
 var imported=CalculatorMeasurement.Read(m.Json());Assert(imported.FullScores[0]==24&&imported.FullScores[6]==120,"Legacy import");
 m.Values[0][0]=null;imported=CalculatorMeasurement.Read(m.Json());Assert(imported.FullScores[0]==null,"Legacy partial import");
+// Exercise actual PDFs (font embedding, full/short/partial results and pagination).
+var pdfFolder=Path.Combine(Path.GetTempPath(),"difer-pdf-tests");Directory.CreateDirectory(pdfFolder);
+var fullPdfModel=new CalculatorMeasurement{Child="Őri Tünde – Árvíztűrő tükörfúrógép",Group="Óvodai csoport",FullScores=sample.Select(p=>(int?)p).ToArray(),WholePercent=true,Date=new DateTime(2026,11,30)};
+foreach(var item in new[]{("teljes",fullPdfModel),("rovid",shortCalc),("hianyos",new CalculatorMeasurement()),("hosszu-nev",new CalculatorMeasurement{Child=new string('Ő',4000),FullScores=sample.Select(p=>(int?)p).ToArray()})}){
+ byte[] pdf=PdfReport.Create(item.Item2);Assert(System.Text.Encoding.ASCII.GetString(pdf,0,5)=="%PDF-","PDF header "+item.Item1);Assert(pdf.Length>5000,"Embedded font PDF "+item.Item1);
+ using var stream=new MemoryStream(pdf);using var parsed=PdfSharp.Pdf.IO.PdfReader.Open(stream,PdfSharp.Pdf.IO.PdfDocumentOpenMode.Import);Assert(parsed.PageCount>0,"PDF can be opened "+item.Item1);if(item.Item1=="hosszu-nev")Assert(parsed.PageCount>1,"Long name paginates");
+ File.WriteAllBytes(Path.Combine(pdfFolder,item.Item1+".pdf"),pdf);
+}
 Console.WriteLine($"{checks} ellenőrzés sikeres.");

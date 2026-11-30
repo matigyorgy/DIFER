@@ -1,4 +1,4 @@
-DIFER KALKULÁTOR 1.1 – HASZNÁLATI ÚTMUTATÓ
+DIFER KALKULÁTOR 1.2 – HASZNÁLATI ÚTMUTATÓ
 
 INDÍTÁS
 Windows 10, 32 bit: a 32 bites ZIP-et válaszd.
@@ -9,8 +9,8 @@ Külön .NET vagy Python telepítés nem szükséges. Az EXE nincs aláírva.
 ÚJ FELÜLET
 Sötét, kétoszlopos kalkulátor: bal oldalon nyerspontok, jobb oldalon
 azonnal frissülő eredmények, fejlettségi szintek és eredménysávok.
-A Név / kód, Csoport és Mérés napja mezők a mentésben és jelentésben
-is megjelennek. A Mintapélda gomb a felhasználó mintaképének adatait tölti be.
+A Név / kód, Csoport és Mérés napja mezők a PDF-jelentésben is megjelennek.
+A felső menüsor nincs jelen. Egyetlen műveleti gomb: Jelentés mentése PDF-be.
 A program üres mezőkkel indul, nem egy gyermek kitalált eredményeivel.
 
 TELJES DIFER
@@ -61,20 +61,22 @@ A rövid részmutatókhoz a PDF nem ad önálló készségszinteket. Ezért kül
 szint csak az írásmozgás mellett és az összesített rövid indexnél szerepel.
 Az összetevők sávjai az adott nyerspont / maximum arányát mutatják;
 nem külön készségdiagnózisok. A mérési módok között váltva mindkét mód
-bevitt pontszámai megmaradnak, és együtt mentődnek.
+bevitt pontszámai az alkalmazás bezárásáig megmaradnak.
 
-MENTÉS, MEGNYITÁS, JELENTÉS
-A Mentés helyi .difer-calc.json fájlt ír. A Mentés másként új fájlt hoz létre.
-Minden gyermek minden mérési alkalmát külön fájlban őrizd meg.
-A Megnyitás az új kalkulátorfájlt és a korábbi .difer.json tételes fájlt is
-fogadja. Régi tételes mérés importjakor csak a teljesen kitöltött készségek
-összpontszámát veszi át; a hiányos készséget üresen hagyja. Az eredeti fájl
-megmarad, a kalkulátoreredményt új fájlba mentheted.
-Jelentés / PDF: helyi HTML eredménylapot készít és megnyitja a böngészőben.
-A nyomtató párbeszédben a Microsoft Print to PDF-fel PDF készíthető.
-A Tételes felvétel gomb külön ablakban megnyitja a korábbi részletes felületet.
-A kalkulátor és a tételes ablak külön mérési adatokat kezel: az összpontszám
-nem bontható vissza a gyermek valódi feladatonkénti válaszaira.
+JELENTÉS MENTÉSE PDF-BE
+Az ablak alján mindig látható Jelentés mentése PDF-be gombra kattints.
+A megjelenő fájlmentő ablakban add meg a PDF nevét és helyét.
+A program közvetlenül valódi PDF-fájlt hoz létre. Nem szükséges böngésző,
+nyomtató, Microsoft Print to PDF vagy internetkapcsolat.
+A jelentés A4-es méretű, magyar ékezeteket támogató beágyazott betűkészlettel.
+Tartalmazza a név / kód, csoport és dátum mezőket, az indexet és a mérési
+változatnak megfelelő részmutatókat, pontszámokat, szinteket és sávokat.
+Hiányos mérés jelentése is menthető; a hiányok egyértelműen megjelennek,
+nem kapnak nulla pontot vagy kitalált szintet. A hibás tartományú pontszámokat
+mentés előtt javítani kell.
+Szerkeszthető mérési fájl nem készül, nincs megnyitás vagy tételes felvétel
+menüpont. A bevitt adatok csak a megnyitott alkalmazásban maradnak meg;
+bezáráskor törlődnek. A PDF-et bezárás előtt mentheted el.
 
 SZINTHATÁROK – TELJES TESZT, NYERSPONT
 Készség                       Előkészítő Kezdő Haladó Befejező Optimum
@@ -97,9 +99,12 @@ A feladatok felvételéhez az eredeti pedagógusi útmutatót kell használni.
 
 ADATOK ÉS ELLENŐRZÉS
 Helyi alkalmazás; nincs regisztráció, adatküldés vagy internetigény.
-A mentett JSON és HTML fájlok nincsenek titkosítva.
+A mentett PDF-fájl nincs titkosítva.
 Nem hivatalos DIFER szoftver. Nem ad BTMN/SNI diagnózist, nem dönt iskolaérettségről.
-A számításokat, beviteli határokat, mentést és jelentést 344 automatikus
+A számításokat, beviteli határokat, PDF-jelentést 357 automatikus
 ellenőrzés vizsgálja. A Windows-célplatformokra fordítás megtörtént;
 tényleges Windows 10/11-es felületi teszt a Linux készítési környezetben
 nem történt.
+
+A PDFsharp és a DejaVu Sans licenceit a mellékelt PDFsharp-LICENSE.txt
+és DejaVu-LICENSE.txt fájlok tartalmazzák.

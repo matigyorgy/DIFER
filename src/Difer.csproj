@@ -1,3 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
-<PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><EnableWindowsTargeting>true</EnableWindowsTargeting><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AssemblyName>DIFER</AssemblyName><Version>1.1.0</Version><FileVersion>1.1.0.0</FileVersion><Product>DIFER Kalkulátor</Product><ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode></PropertyGroup>
-</Project>
+<PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><EnableWindowsTargeting>true</EnableWindowsTargeting><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AssemblyName>DIFER</AssemblyName><Version>1.2.0</Version><FileVersion>1.2.0.0</FileVersion><Product>DIFER Kalkulátor</Product><ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode></PropertyGroup>
+<ItemGroup>
+  <PackageReference Include="PDFsharp" Version="6.2.0" />
+</ItemGroup>
+<ItemGroup><EmbeddedResource Include="Fonts/*.ttf" /></ItemGroup></Project>

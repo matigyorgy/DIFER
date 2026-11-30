@@ -1,4 +1,4 @@
-# DIFER – Kalkulátor 1.1
+# DIFER – Kalkulátor 1.2
 
 Magyar nyelvű Windows-alkalmazás **teljes és rövid DIFER** eredmények kiértékelésére. Sötét, kétoszlopos felület: bal oldalon összpontszámok, jobb oldalon azonnal frissülő DIFER-index és eredménysávok.
 
@@ -16,11 +16,13 @@ Csomagold ki a ZIP-et, majd indítsd el a **DIFER.exe** fájlt. Külön .NET-tel
 1. Válaszd ki a **Teljes DIFER** vagy **Rövid DIFER** mérési változatot.
 2. Add meg az összpontszámokat. Az üres mező nem nulla pont; az érvénytelen értéket jelzi a program.
 3. Olvasd le a frissülő eredményt. A teljes mérésben mind a hét készség saját szintbesorolást kap. A rövid mérés a PDF rövid indexét számolja a négy összetevőből.
-4. Mentsd a mérést helyi JSON-fájlba, vagy készíts nyomtatható jelentést a **Jelentés / PDF** gombbal.
+4. Kattints az alul mindig látható **Jelentés mentése PDF-be** gombra, és válaszd ki a fájl helyét.
 
-A **Mintapélda** a felhasználó referenciaképének pontjait tölti be. A pontos százalékok átlaga 83,7 %p; az **Egész %p** kapcsolóval a mintaképnek megfelelő 83,4 %p adódik. A jelentés feltünteti a számítási módot.
+A felső gombsor megszűnt. Egyetlen műveleti gomb maradt: a jelentés közvetlenül valódi PDF-fájlba menthető, böngésző, nyomtató vagy külön PDF-program nélkül. A PDF tartalmazza a nevet, csoportot, dátumot, indexet, szinteket és eredménysávokat; a magyar ékezetekhez beágyazott betűkészletet használ.
 
-A **Tételes felvétel** megnyitja a korábbi, 234 beviteli mezős részletes rögzítőt. Az összpontszámos kalkulátor és a részletes rögzítő külön adatokat kezel. Korábbi tételes mentés a kalkulátorba is beolvasható, a kitöltött készségek összpontszámainak átvételével.
+A kalkulátor nem ment szerkeszthető mérési fájlt. A bevitt pontok az alkalmazás bezárásakor törlődnek; a jelentést előtte PDF-be mentheted.
+
+A pontos százalékok átlaga a referenciaadatokkal 83,7 %p; az **Egész %p** kapcsolóval a mintaképnek megfelelő 83,4 %p adódik. A jelentés feltünteti a számítási módot.
 
 ## A rövid mérés értelmezése
 
@@ -43,7 +45,7 @@ Kimenet: `kiadas/win-x64` vagy `kiadas/win-x86`.
 dotnet run --project tests/Tests.csproj
 ```
 
-344 ellenőrzés: készségszintek, teljes/rövid index, táblázati határértékek, beviteli tartományok, JSON-mentés, korábbi fájlok importja és HTML-jelentés.
+357 ellenőrzés: pontozási határértékek, teljes/rövid index, beviteli tartományok, korábbi adatmodell, valamint tényleges PDF-generálás és megnyithatóság teljes, rövid, hiányos mérésnél és többoldalas jelentésben. A PDF-eket külön szövegkinyeréssel és képi ellenőrzéssel is ellenőriztük.
 
 A Windows-célplatformokra fordítás ellenőrzött; tényleges Windows 10/11-es felületi teszt a készítéskor használt Linux-környezetben nem történt.
 
@@ -52,3 +54,5 @@ A Windows-célplatformokra fordítás ellenőrzött; tényleges Windows 10/11-es
 A felhasználó által rendelkezésre bocsátott `DIFER-rendszer.pdf` és `Difer-kiértékelése-1.pdf`. Az eredeti dokumentumok nem részei a nyilvános tárolónak. A pedagógusi vizsgálathoz az eredeti feladatlapokat és útmutatót kell használni.
 
 Nem hivatalos DIFER-alkalmazás; nem ad BTMN/SNI diagnózist, nem dönt iskolaérettségről. A mérési fájlokat ne töltsd fel a nyilvános tárolóba.
+
+A PDF-generálás a [PDFsharp](https://github.com/empira/PDFsharp) könyvtárat és a [DejaVu Sans](https://dejavu-fonts.github.io/) betűkészletet használja; licenceik a `docs` mappában találhatók.
