@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+kiadas/
+*.difer.json
+*.tmp
+.vs/

@@ -1,0 +1,84 @@
+DIFER – Mérési eredmények 1.0
+
+INDÍTÁS
+Windows 10: 32 bites (win-x86) vagy 64 bites (win-x64) változat.
+Windows 11: a 64 bites (win-x64) változatot válaszd.
+A DIFER.exe közvetlenül indítható, nem szükséges Python vagy külön .NET telepítése.
+Az első indítás a beépített futtatókörnyezet kicsomagolása miatt tovább tarthat.
+A program nincs digitálisan aláírva, ezért a Windows jelezheti, hogy ismeretlen kiadótól származik.
+
+MIRE VALÓ?
+A pedagógus által felvett TELJES DIFER eredményeinek kézi rögzítésére és
+kiértékelésére. A gyermekkel végzett vizsgálatot, a pedagógusi megfigyelést,
+az írásminták értékelését nem automatizálja. A feladatokhoz az eredeti PDF
+feladatlapjait és instrukcióit kell használni.
+A rövidített tesztek szorzóit és a beszédhanghallás 15 tételes megállási
+szabályát ez a változat nem alkalmazza: mind a 60 tételt értékelni kell.
+
+HASZNÁLAT
+1. Add meg a gyermek nevét vagy kódját, a csoportot, a dátumot és a vizsgálót.
+2. A készségek fülein rögzítsd a fejlődési mutató tételeit.
+   Az üres mező jelentése: nincs értékelve; ez nem nulla pont.
+   Bináris tétel: 0 = ? még nem működik, 1 = pipa / működik.
+   Számlálás: 0–21 pont. Szocialitás: tételenként 1–5 pont.
+3. Az összesítés minden készséghez külön mutatja a pontszámot, százalékot és
+   szintet. Hiányos készséghez nem ad százalékos eredményt vagy szintet.
+   DIFER-index csak a teljes mérésből jelenik meg.
+4. A Mentés gomb helyi .difer.json fájlt készít. Megnyitással folytatható.
+   Minden gyermek minden mérési alkalmát külön fájlban őrizd meg.
+   Mentés másként: a korábbi fájl megtartásával új mérési fájl menthető.
+5. Nyomtatható jelentés: részletes HTML dokumentumot készít és megnyitja
+   az alapértelmezett böngészőben. Ott a Nyomtatás / Mentés PDF-ként gombbal
+   nyomtatható, illetve a Microsoft Print to PDF segítségével PDF készíthető.
+
+AZ EGYES TÉTELEK ÉRTÉKELÉSE
+Mind a 234 beviteli mező mellett szerepel a teljesítés értékelése; ez a
+jelentésben is megjelenik. Az öt fejlettségi szint a készség összesített
+pontszámára vonatkozik, nem az egyetlen 0/1 pontos feladat minősítése.
+Írásmozgásnál rajzonként tartalom, elhelyezés és méret értékelhető.
+Hibás tartalom esetén az elhelyezés és méret automatikusan nulla;
+hibás elhelyezés esetén a méret nulla. Ha a későbbi szempontot sikeresre
+állítod, a szükséges korábbi szempontokat is sikeresre állítja a program.
+A megváltozott eredményeket mindig ellenőrizd a gyermek rajzán.
+
+SZINTHATÁROK – TELJES TESZT, NYERSPONT
+Készség                       Előkészítő Kezdő Haladó Befejező Optimum
+Írásmozgás-koordináció          0–5        6–11  12–16  17–21    22–24
+Beszédhanghallás               0–30      31–41  42–47  48–53    54–60
+Relációszókincs                0–11      12–16  17–19  20–21    22–24
+Elemi számolás                 0–28      29–40  41–46  47–52    53–58
+Tapasztalati következtetés     0–9       10–15  16–22  23–27    28–32
+Összefüggés-megértés           0–9       10–16  17–22  23–27    28–32
+Szocialitás                   24–59     60–77  78–89  90–102  103–120
+
+A százalék a pontszám / maximális pontszám × 100, egy tizedesre megjelenítve.
+A szintbesorolás közvetlenül a nyerspont alapján történik; a kerekítés nem
+változtatja meg. A régi PDF egész százalékos átváltási sorai helyenként
+eltérhetnek a matematikailag számított értéktől. A program nem másolja
+át ezeket az eltéréseket.
+A DIFER-index a hét készség kerekítetlen százalékának számtani átlaga.
+Besorolása a teljes teszt összesítő ábrájának (26. PDF-oldal) színhatárai
+alapján: 0–<50 előkészítő, 50–<65 kezdő, 65–<75 haladó, 75–<85 befejező,
+85–100 optimum. A rövid DIFER 27. oldali átváltási tábláját nem használja.
+
+FORRÁSOK
+A felhasználó által mellékelt DIFER-rendszer.pdf:
+3. oldal: értékelés és a DIFER-index meghatározása;
+26. oldal: teljes teszt összesítő ábra;
+28–35. oldal: fejlődési mutatók és készségenkénti nyerspont-határok;
+36. oldal: írásmozgás-koordináció értékelési függőségei.
+A PDF sorszámai a fájlban elfoglalt oldal helyét jelentik.
+A Difer-kiértékelése-1.pdf az értékelés használati hátterét mutatja be.
+
+ADATOK
+Nincs regisztráció, internetkapcsolat vagy adatküldés.
+Az adatok csak kifejezett mentéskor kerülnek az általad megadott fájlba.
+A JSON és HTML fájlok nincsenek titkosítva; tárold őket megfelelő helyen.
+Kilépéskor vagy új mérés nyitásakor a program rákérdez a nem mentett adatokra.
+
+ELLENŐRZÉS ÉS KORLÁTOK
+Nem hivatalos DIFER szoftver. Nem ad BTMN/SNI diagnózist, és nem dönt
+iskolaérettségről. A pontozás és a szinthatárok automatizált ellenőrzéseken
+estek át. A Windows célplatformra fordítás sikeres; Windows 10/11 rendszeren
+történő tényleges indítási és felületi teszt ebben a Linux környezetben nem
+volt elvégezhető. Első használat előtt ismert eredményű méréssel ellenőrizd.
