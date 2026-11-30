@@ -4,7 +4,7 @@ using System.Text;
 using System.Text.Json;
 namespace Difer;
 static class Program {
- [STAThread] static void Main(){ApplicationConfiguration.Initialize();Application.Run(new MainForm());}
+ [STAThread] static void Main(){ApplicationConfiguration.Initialize();System.Globalization.CultureInfo.CurrentCulture=Calculator.Hu;System.Globalization.CultureInfo.CurrentUICulture=Calculator.Hu;Application.Run(new CalculatorForm());}
 }
 public class MainForm:Form {
  Measurement model=new(); bool dirty=false,loading=false; string? path;
