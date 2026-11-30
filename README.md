@@ -6,10 +6,10 @@ Magyar nyelvű, helyben működő Windows-alkalmazás a pedagógus által felvet
 
 **[Letölthető Windows-változatok](https://github.com/matigyorgy/DIFER/releases/latest)**
 
-- **32 bites Windows 10:** `DIFER-Windows-10-32bit.zip`
-- **64 bites Windows 10 vagy Windows 11:** `DIFER-Windows-10-11-64bit.zip`
+- **[32 bites Windows 10 – letöltés](https://github.com/matigyorgy/DIFER/raw/refs/heads/main/downloads/DIFER-Windows-10-32bit.zip)**
+- **[64 bites Windows 10 vagy Windows 11 – letöltés](https://github.com/matigyorgy/DIFER/raw/refs/heads/main/downloads/DIFER-Windows-10-11-64bit.zip)**
 
-A kiadás **Assets** részéből a megfelelő ZIP-et töltsd le. Csomagold ki, majd indítsd el a `DIFER.exe` fájlt. Nincs szükség külön .NET telepítésére. Az EXE-k közvetlenül is letölthetők; a ZIP-ek használati útmutatót is tartalmaznak. A program nincs digitálisan aláírva.
+A fenti hivatkozásokkal vagy a kiadás leírásában lévő linkekkel a megfelelő ZIP-et töltsd le. Csomagold ki, majd indítsd el a `DIFER.exe` fájlt. Nincs szükség külön .NET telepítésére. A ZIP-ek használati útmutatót is tartalmaznak. A program nincs digitálisan aláírva.
 
 A **Code → Download ZIP** a forráskódot tölti le; az indítható program a **Releases** részben található.
 
