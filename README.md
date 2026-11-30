@@ -1,4 +1,4 @@
-# DIFER – Kalkulátor 1.2
+# DIFER – Kalkulátor 1.3
 
 Magyar nyelvű Windows-alkalmazás **teljes és rövid DIFER** eredmények kiértékelésére. Sötét, kétoszlopos felület: bal oldalon összpontszámok, jobb oldalon azonnal frissülő DIFER-index és eredménysávok.
 
@@ -10,6 +10,14 @@ Magyar nyelvű Windows-alkalmazás **teljes és rövid DIFER** eredmények kiér
 Csomagold ki a ZIP-et, majd indítsd el a **DIFER.exe** fájlt. Külön .NET-telepítés nem szükséges. A program nincs digitálisan aláírva.
 
 [Legfrissebb kiadás](https://github.com/matigyorgy/DIFER/releases/latest) · [Részletes használati útmutató és pontozási szabályok](docs/Hasznalati-utmutato.txt)
+
+## Ikon
+
+Saját, mesekönyves alkalmazásikon: két gyermek egy nyitott piros könyvvel. Az EXE, az ablak és a tálca ugyanazt az ikont használja. A többméretes ICO a 16–256 képpontos Windows-megjelenítéshez készült.
+
+## Ablakméret
+
+Fix keretes, nem átméretezhető és nem nagyítható ablak, görgetősáv nélkül. Az alap munkaterület 1000 × 660 képpont 100%-os Windows-nagyításnál. Induláskor a képernyő szabad területe és a Windows nagyítása alapján szükség esetén kisebb ablakot és betűméretet választ. A hét készség és a PDF-mentés gomb a rendelkezésre álló területen oszlik el; a teljes és rövid mérés közötti váltás nem változtatja meg az ablak méretét.
 
 ## Használat
 
